@@ -1,20 +1,20 @@
 {
-  "name": "pyhdf",
-  "package": "pyhdf",
-  "version": "1.0.0",
-  "title": "مكتبة pyhdf — مكتبة pyhdf للغة APL للغة APL",
-  "description": "مكتبة pyhdf للغة APL. كلمات عربية للغة APL تلف حزمة pyhdf.",
-  "entry": "pyhdf_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyhdf"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyhdf"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyhdf"
+ "name": "pyhdf",
+ "package": "pyhdf",
+ "version": "1.0.0",
+ "title": "مكتبة pyhdf للغة APL",
+ "description": "مكتبة pyhdf للغة APL. كلمات عربية للغة APL تلف حزمة pyhdf.",
+ "entry": "pyhdf_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyhdf"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyhdf"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyhdf"
 }
